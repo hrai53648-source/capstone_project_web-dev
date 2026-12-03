@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wanderlust - Travel Agency</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+  body{background:#f5f5f5;color:#333;}
+
+  /* Navbar */
+  nav{
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  }
+  .logo{color:#1a6daa;font-size:22px;font-weight:bold;}
+  nav ul{display:flex;list-style:none;gap:20px;font-size:13px;}
+  nav ul li{cursor:pointer;color:#555;}
+  nav ul li:hover{color:#1a6daa;}
+
+  /* Hero Section */
+  .hero{
+    height:480px;
+    background:linear-gradient(rgba(0,80,130,0.45), rgba(0,80,130,0.45)),
+    url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+  }
+  .hero h1{font-size:36px;line-height:1.3;}
+  .hero p{font-size:14px;margin:12px 0 20px;max-width:450px;opacity:0.9;}
+  .hero button{
+    background:#f5a623;
+    border:none;
+    padding:12px 25px;
+    border-radius:20px;
+    font-weight:bold;
+    cursor:pointer;
+    color:#fff;
+  }
+  .hero button:hover{background:#e09000;}
+
+  /* Sections */
+  .section{padding:35px 60px;text-align:center;}
+  .section h2{color:#1a6daa;margin-bottom:25px;}
+
+  .cards{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;}
+  .card{
+    background:#fff;
+    width:220px;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    text-align:left;
+  }
+  .card img{width:100%;height:130px;object-fit:cover;}
+  .card-content{padding:12px;}
+  .card-content h3{font-size:14px;color:#1a6daa;}
+  .card-content p{font-size:12px;color:#777;margin-top:5px;line-height:1.4;}
+
+  .price{color:#f5a623 !important;font-weight:bold;margin-top:8px !important;}
+  .package-card{width:250px;}
+
+  footer{background:#1a6daa;color:white;padding:15px;text-align:center;font-size:13px;margin-top:20px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Wanderlust</div>
+  <ul>
+    <li>Destinations</li>
+    <li>Packages</li>
+    <li>How It Works</li>
+    <li>Testimonials</li>
+    <li>Blog</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <h1>Explore the World with<br>Wanderlust</h1>
+  <p>Your adventure starts here. Discover breathtaking destinations, curated tours, and unforgettable experiences.</p>
+  <button>Start Your Journey</button>
+</div>
+
+<div class="section">
+  <h2>Popular Destinations</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400">
+      <div class="card-content"><h3>Maldives</h3><p>Crystal clear waters and white sandy beaches.</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400">
+      <div class="card-content"><h3>Paris</h3><p>The city of lights and romance awaits you.</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=400">
+      <div class="card-content"><h3>Bali</h3><p>Experience the magic of tropical paradise.</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=400">
+      <div class="card-content"><h3>New York</h3><p>The city that never sleeps, full of wonders.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="padding-top:0;">
+  <h2>Tour Packages</h2>
+  <div class="cards">
+    <div class="card package-card">
+      <div class="card-content"><h3>Maldives Escape</h3><p>Luxury resort, snorkeling, island hopping.</p><p class="price">$1,499</p><p>5 Days / 4 Nights</p></div>
+    </div>
+    <div class="card package-card">
+      <div class="card-content"><h3>Paris Discovery</h3><p>Eiffel Tower, Louvre, Seine cruise.</p><p class="price">$1,899</p><p>7 Days / 6 Nights</p></div>
+    </div>
+    <div class="card package-card">
+      <div class="card-content"><h3>Bali Adventure</h3><p>Temples, rice terraces, beaches.</p><p class="price">$999</p><p>6 Days / 5 Nights</p></div>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 Wanderlust Travel Agency | Made with ❤️</footer>
+
+</body>
+</html>
